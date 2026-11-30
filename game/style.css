@@ -1,0 +1,17 @@
+/* Emberfall — page chrome. The game itself draws everything on canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0c0f14; height: 100%; }
+body {
+  display: flex; align-items: center; justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif; color: #e8e0cc;
+}
+#stage { width: min(1280px, 100vw); }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 1280 / 480;
+  background: #1c2b1a; border: 2px solid #3a2f22; border-radius: 6px;
+  cursor: crosshair; image-rendering: auto;
+}
+#hint {
+  margin-top: 6px; text-align: center; font-size: 12px; letter-spacing: .04em;
+  color: #9a8f78;
+}
